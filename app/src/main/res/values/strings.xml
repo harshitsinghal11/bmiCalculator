@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">BMI Calculator</string>
+    <string name="heading">Simple BMI CALCULATOR</string>
+    <string name="class3obese">OBESE CLASS 3</string>
+    <string name="class2obese">OBESE CLASS 2</string>
+    <string name="class1obese">OBESE CLASS 1 (Overweight)</string>
+    <string name="normalWeight">Normal Weight</string>
+    <string name="underWeight">Underweight</string>
+</resources>
